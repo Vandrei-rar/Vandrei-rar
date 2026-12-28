@@ -74,6 +74,10 @@ Software Engineer with **5+ years of experience** building resilient systems acr
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
 
+#### **AI Coding Agents & Workflows**
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-0284C7?style=for-the-badge&logo=google&logoColor=white)
 </div>
 
 ---

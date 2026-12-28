@@ -81,8 +81,7 @@ Software Engineer with **5+ years of experience** building resilient systems acr
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vandrei-rar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USERNAME_AQUI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=Vandrei-rar&theme=tokyonight&hide_border=true&background=0F172A&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0284C7,100:0F172A&height=100&section=footer" width="100%" />

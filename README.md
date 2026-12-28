@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/vandrei-peres-5b90aa1b9/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:SEU_EMAIL_AQUI">
+<a href="mailto:vandreiribeiro@gmail.com">
   <img src="https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <img src="https://img.shields.io/badge/Location-Brazil_(Remote_B2B)-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
@@ -15,7 +15,7 @@
 <br />
 
 <img src="https://img.shields.io/badge/Portuguese-Native-1E293B?style=flat-square" alt="Portuguese" />
-<img src="https://img.shields.io/badge/French-B2_(Upper--Intermediate)-1E293B?style=flat-square" alt="French" />
+<img src="https://img.shields.io/badge/French-B1_(Intermediate)-1E293B?style=flat-square" alt="French" />
 <img src="https://img.shields.io/badge/English-B1_(Intermediate)-1E293B?style=flat-square" alt="English" />
 
 </div>
